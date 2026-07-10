@@ -1,0 +1,12 @@
+BUILD THE APK USING ONLY A WEB BROWSER
+
+1. Sign in to GitHub.com and create a new empty repository named DheeranBuildersApp.
+2. Upload all files and folders from this project to the repository.
+   Important: also upload the hidden .github folder.
+3. Open the repository's Actions tab.
+4. Select "Build Dheeran Builders APK" and click "Run workflow".
+5. When the run completes, open it and download the artifact named "Dheeran-Builders-APK".
+6. Extract the downloaded ZIP. The installable file is app-debug.apk.
+7. Send the APK to your Android phone and open it. Allow "Install unknown apps" when Android asks.
+
+No Android Studio is required.
